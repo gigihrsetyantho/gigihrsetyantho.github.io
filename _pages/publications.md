@@ -23,6 +23,7 @@ For a complete list of updated publications and citation records, please visit m
 ---
 
 ## International Conferences
+5. **Setyantho, G. R.**, Rhee, J. H., Yim, S. H. L., & Heo, Y. (2026). Advancing wind speed prediction with hybrid urban canopy model based on the Random Forest and SHAP interpretability. **Asian Conference of the International Building Performance Simulation Association (ASim2026)**, Singapore. *(Oral Presentation)* 
 4. **Setyantho, G. R.**, & Heo, Y. (2025). [*Reducing the gap between predicted and measured urban microclimate through handling parameter uncertainty and model-form uncertainties*](https://doi.org/10.26868/25222708.2025.1459). **Building Simulation 2025 (BS2025)**, Brisbane, Australia. *(Oral Presentation)* 
 3. **Setyantho, G. R.**, & Heo, Y. (2023). *Evaluation of urban canopy model for urban microclimate predictions at different urban contexts.* **11th International Conference on Urban Climate (ICUC-11)**, Sydney, Australia. *(Oral Presentation)*
 2. **Setyantho, G. R.**, & Heo, Y. (2022). [*GIS-based urban characterization for urban wind prediction*](https://confit.atlas.jp/guide/event/icapps2022/subject/K3/tables?cryptoId=). International Conference of Asia-Pacific Planning Societies (ICAPPS), Nagasaki, Japan. *(Online Oral Presentation)*
