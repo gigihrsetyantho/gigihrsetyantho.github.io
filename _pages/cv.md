@@ -11,7 +11,7 @@ redirect_from:
 
 
 ## Education
-(Sep. 2021 - Aug. 2026(_*expected_)) **Ph.D.** in **Civil, Environmental, and Architectural Engineering**, **Korea University (KU)**, Republic of Korea  
+(Sep. 2021 - Aug. 2026) **Ph.D.** in **Civil, Environmental, and Architectural Engineering**, **Korea University (KU)**, Republic of Korea  
  * Graduate research assistant in [Urban Environment and Energy Laboratory (UE2Lab)](https://ue2lab.korea.ac.kr/), supervised by [Prof. Yeonsook Heo](https://ace.korea.ac.kr/bbs/board.php?bo_table=eng2_1&wr_id=27).
  * Visiting Ph.D. Student in [Urban Climate Design Lab (UCDL)](https://cde.nus.edu.sg/arch-ucdl/), National University of Singapore (NUS), hosted by [Prof. Chao Yuan](https://cde.nus.edu.sg/arch/staffs/yuan-chao-dr/).
  * Dissertation: Development of a hybrid urban canopy model for wind speed prediction under actual urban contexts.
